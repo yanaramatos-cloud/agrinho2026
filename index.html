@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte, Futuro Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>EcoAgro Tech</h1>
+        <p>Equilíbrio entre produção e meio ambiente</p>
+    </header>
+
+    <main class="container">
+        <section class="formulario">
+            <h2>Simulador de Sustentabilidade</h2>
+            
+            <label for="area">Tamanho da plantação (em hectares):</label>
+            <input type="number" id="area" placeholder="Ex: 10">
+
+            <label for="tecnica">Escolha uma prática sustentável:</label>
+            <select id="tecnica">
+                <option value="gotejamento">Irrigação por Gotejamento (Economia de Água)</option>
+                <option value="solar">Energia Solar na Fazenda (Redução de CO₂)</option>
+                <option value="organico">Adubo Orgânico (Preservação do Solo)</option>
+            </select>
+
+            <button onclick="calcularImpacto()">Calcular Impacto</button>
+        </section>
+
+        <section id="resultado" class="resultado-oculto">
+            <h3>Resultado da Simulação</h3>
+            <p id="texto-resultado"></p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
